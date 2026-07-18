@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LifeVault - Help & User Guide</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <i class="fa-solid fa-shield-halved"></i> Life<span>Vault</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="help.html" class="active">Help & Guide</a></li>
+          <li><a href="support.html">Support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Title Banner -->
+  <section class="hero" style="padding: 40px 24px;">
+    <div class="hero-content">
+      <h1 style="font-size: 36px;">User Guide & <span>Help Documentation</span></h1>
+      <p style="margin-bottom: 0;">Step-by-step use cases to manage profiles, documents, notifications, and backups offline.</p>
+    </div>
+  </section>
+
+  <!-- Help Layout Wrapper -->
+  <div class="content-wrapper">
+    <!-- Sidebar Sticky Menu -->
+    <aside class="sidebar">
+      <ul>
+        <li><a href="#dashboard" class="active"><i class="fa-solid fa-gauge"></i> Dashboard Overview</a></li>
+        <li><a href="#profiles"><i class="fa-solid fa-users"></i> Managing Profiles</a></li>
+        <li><a href="#documents"><i class="fa-solid fa-folder-open"></i> Document Cataloging</a></li>
+        <li><a href="#share-upload"><i class="fa-solid fa-share-nodes"></i> Upload via Sharing</a></li>
+        <li><a href="#lifepulse"><i class="fa-solid fa-bell"></i> LifePulse Reminders</a></li>
+        <li><a href="#backups"><i class="fa-solid fa-database"></i> Backups & Security</a></li>
+      </ul>
+    </aside>
+
+    <!-- Detailed Content -->
+    <main class="help-content">
+      
+      <!-- Section 1: Dashboard -->
+      <section id="dashboard" class="help-section">
+        <h2>Dashboard Overview</h2>
+        <div class="help-step">
+          <p>The Dashboard is the central control hub of LifeVault. It presents key statistics about your database (total files, expiring soon items, expired items, family members) and lists upcoming notifications chronologically.</p>
+          <div class="screenshot-container">
+            <img src="images/Dashboard.jpg" alt="LifeVault Dashboard" class="screenshot">
+            <p class="screenshot-caption">Figure 1: Main Dashboard Screen showing quick stats and upcoming events (masked details).</p>
+          </div>
+          <h3>Click-to-Navigate Features:</h3>
+          <p>Tapping cards on the dashboard redirects you automatically to resolve actions:</p>
+          <ul>
+            <li><strong>Total Files Card:</strong> Opens the vault with all items displayed.</li>
+            <li><strong>Expiring Soon/Expired Cards:</strong> Opens the vault with filtered views highlighting documents that need immediate action.</li>
+            <li><strong>Upcoming Event Items:</strong> Tapping birthday items opens the family member's details page; tapping custom events opens the LifePulse screen and opens the details popup immediately.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Section 2: Profiles -->
+      <section id="profiles" class="help-section">
+        <h2>Managing Family Profiles</h2>
+        <p>A family profile acts as an owner record. Before saving a document, you must set up at least one profile (e.g., "Self") in the Family space to link files, medical metadata, and emergency details.</p>
+        
+        <div class="help-step">
+          <h3>Step 2.1: View Family Members</h3>
+          <p>Tapping the "Family" navigation tab displays your cataloged family list. Press the floating action button (+) to add new members.</p>
+          <div class="screenshot-container">
+            <img src="images/Family Page.jpg" alt="Family List Space" class="screenshot">
+            <p class="screenshot-caption">Figure 2: Family profiles list page.</p>
+          </div>
+        </div>
+
+        <div class="help-step">
+          <h3>Step 2.2: Add Basic Profile Details & Contact Actions</h3>
+          <p>Fill out the profile's Full Name, Date of Birth, Relationship, Gender, and Contact details. 
+          Inside the "Contact Information" section, LifeVault renders shortcut buttons to <strong>Call</strong>, send a <strong>WhatsApp</strong> message, or draft an <strong>Email</strong>. These buttons automatically enable if a phone number or email address is available.</p>
+          <div class="screenshot-container">
+            <img src="images/Family Basic.jpg" alt="Family Basic Tab" class="screenshot">
+            <p class="screenshot-caption">Figure 3: Basic Info tab showing quick communication shortcuts.</p>
+          </div>
+        </div>
+
+        <div class="help-step">
+          <h3>Step 2.3: Physical, Medical, & Emergency Details</h3>
+          <p>Swipe through tabs to manage clothing sizes (shirt, pant, shoe sizes in US/UK/EU), blood groups, known allergies, chronic conditions, prescriptions, and emergency contact details.</p>
+          <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin-bottom: 24px;">
+            <div class="screenshot-container" style="max-width: 30%;">
+              <img src="images/Family Physical.jpg" alt="Physical Details" class="screenshot">
+            </div>
+            <div class="screenshot-container" style="max-width: 30%;">
+              <img src="images/Family Medical.jpg" alt="Medical Details" class="screenshot">
+            </div>
+            <div class="screenshot-container" style="max-width: 30%;">
+              <img src="images/Family Emergency Tab.jpg" alt="Emergency Details" class="screenshot">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Document Cataloging -->
+      <section id="documents" class="help-section">
+        <h2>Document Cataloging & Management</h2>
+        
+        <div class="help-step">
+          <h3>Step 3.1: Browse the Vault Catalog</h3>
+          <p>The Vault tab lists all saved documents. Filter categories (passports, driver's licenses, health certs, education) or search by keywords using the filter chips at the top.</p>
+          <div class="screenshot-container">
+            <img src="images/Vault Home.jpg" alt="Vault Home Catalog" class="screenshot">
+            <p class="screenshot-caption">Figure 4: Vault tab displaying files with expiration status indicator tags.</p>
+          </div>
+        </div>
+
+        <div class="help-step">
+          <h3>Step 3.2: Scan and Import Documents</h3>
+          <p>Press the add button (+) in the Vault tab. You can use the native <strong>Document Scanner</strong> (which crops borders automatically and extracts text using OCR), import existing photos from the gallery, or manually key in details.</p>
+          <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin-bottom: 24px;">
+            <div class="screenshot-container" style="max-width: 45%;">
+              <img src="images/Add Vault.jpg" alt="Add Vault Form" class="screenshot">
+              <p class="screenshot-caption">Figure 5: Adding a document details.</p>
+            </div>
+            <div class="screenshot-container" style="max-width: 45%;">
+              <img src="images/Edit Document.jpg" alt="Edit Document Form" class="screenshot">
+              <p class="screenshot-caption">Figure 6: Editing an existing document.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="help-step">
+          <h3>Step 3.3: Preview Document & Expiries</h3>
+          <p>Open a document to view details (number, authority, issue/expiry dates). You can tap 'View PDF' to read/export the file. Red color tags warn you of expired items.</p>
+          <div class="screenshot-container">
+            <img src="images/Valut Preview.jpg" alt="Document Preview Detail" class="screenshot">
+            <p class="screenshot-caption">Figure 7: Detailed preview of a cataloged document.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: System Share Upload -->
+      <section id="share-upload" class="help-section">
+        <h2>Uploading Files via System Share</h2>
+        <div class="help-step">
+          <p>You can upload PDFs or images to LifeVault from <strong>any other application</strong> (like Adobe Reader, Gmail, WhatsApp, or File Managers) without opening LifeVault first:</p>
+          <ol style="margin-left: 24px; margin-bottom: 20px;">
+            <li>Select the document or image file in your external app.</li>
+            <li>Tap the <strong>Share</strong> button.</li>
+            <li>Choose <strong>LifeVault</strong> from the share dialog application list.</li>
+            <li>LifeVault will launch automatically and direct you to the Save Document form with the shared file already pre-attached.</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Section 5: LifePulse Events -->
+      <section id="lifepulse" class="help-section">
+        <h2>LifePulse Events & Smart Reminders</h2>
+        <p>LifePulse tracks life milestones, payment timelines, custom dates, and birthdays, sending local notification alerts before the event happens.</p>
+        
+        <div class="help-step">
+          <h3>Step 5.1: Manage Reminders</h3>
+          <p>Tapping the notifications tab displays the LifePulse timeline. You can filter events by category (Anniversary, Renewal, Payment, Custom).</p>
+          <div class="screenshot-container">
+            <img src="images/Pulse Home.jpg" alt="Pulse Home Screen" class="screenshot">
+            <p class="screenshot-caption">Figure 8: LifePulse timeline screen.</p>
+          </div>
+        </div>
+
+        <div class="help-step">
+          <h3>Step 5.2: Create and Link Profile Events</h3>
+          <p>To schedule an alert, set the date, recurrence, and remind days before. You can link the event to a family member profile. If the profile contains contact details, communication shortcuts are automatically loaded into the preview card for quick access.</p>
+          <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; margin-bottom: 24px;">
+            <div class="screenshot-container" style="max-width: 45%;">
+              <img src="images/Pulse Edit.jpg" alt="Editing LifePulse Event" class="screenshot">
+              <p class="screenshot-caption">Figure 9: Setting up a custom life event.</p>
+            </div>
+            <div class="screenshot-container" style="max-width: 45%;">
+              <img src="images/Pulse Preview.jpg" alt="Previewing LifePulse Event details" class="screenshot">
+              <p class="screenshot-caption">Figure 10: Event details popup with quick-actions.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Security & Backups -->
+      <section id="backups" class="help-section">
+        <h2>Security Settings & Encrypted Backups</h2>
+        <div class="help-step">
+          <h3>Step 6.1: Security Toggles</h3>
+          <p>In settings, enable Biometric Authentication (Face ID or Fingerprint) or set a secure PIN login to lock your vault when the app is closed.</p>
+          <div class="screenshot-container">
+            <img src="images/Settings.jpg" alt="Settings Page" class="screenshot">
+            <p class="screenshot-caption">Figure 11: Security configuration panel.</p>
+          </div>
+        </div>
+
+        <div class="help-step">
+          <h3>Step 6.2: Create Encrypted Database Backup</h3>
+          <p>LifeVault keeps no data in the cloud. To prevent data loss, back up your database regularly:</p>
+          <ol style="margin-left: 24px; margin-bottom: 20px;">
+            <li>Go to settings and select <strong>Export Secure Vault</strong>.</li>
+            <li>Enter a password (your backup is encrypted using AES-256). <em>Do not forget this password; it cannot be recovered.</em></li>
+            <li>Save the resulting `.lvvault` file to a secure directory (Google Drive, external drive, or secondary PC folder).</li>
+          </ol>
+        </div>
+
+        <div class="help-step">
+          <h3>Step 6.3: Restore Vault</h3>
+          <p>To restore details, select <strong>Restore Secure Vault</strong> from settings, locate your `.lvvault` backup file, enter your password, and restart the application.</p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="help.html">Help Guide</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="support.html">Support</a>
+    </div>
+    <p>&copy; 2026 LifeVault. Developed with privacy as first priority. 100% Safe Local Storage.</p>
+  </footer>
+
+</body>
+</html>
