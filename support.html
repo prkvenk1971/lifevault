@@ -36,33 +36,37 @@
   <!-- Content Wrapper -->
   <main style="max-width: 900px; margin: 40px auto; padding: 0 24px;">
     
-    <!-- Anonymity Advice Section -->
+    <!-- Tips and Instructions Section -->
     <div style="background-color: var(--white); padding: 32px; border-radius: 16px; box-shadow: var(--shadow-premium); margin-bottom: 32px;">
-      <h3 style="color: var(--primary-navy); margin-bottom: 12px;"><i class="fa-solid fa-user-secret" style="color: var(--accent-gold); margin-right: 8px;"></i> Keeping Support Anonymous</h3>
-      <p style="color: var(--text-light); font-size: 15px; margin-bottom: 12px;">If you want to manage user inquiries privately without publishing your personal inbox address in the code or on the web, you have two great options:</p>
+      <h3 style="color: var(--primary-navy); margin-bottom: 12px;"><i class="fa-solid fa-circle-info" style="color: var(--accent-gold); margin-right: 8px;"></i> How to get Diagnostics & Debug Logs</h3>
+      <p style="color: var(--text-light); font-size: 15px; margin-bottom: 12px;">To help us identify and fix your issue quickly, please include the following in your support request:</p>
       
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 20px;">
-        <div style="background-color: var(--bg-soft); padding: 20px; border-radius: 12px; border-left: 4px solid var(--accent-gold);">
-          <h4 style="color: var(--primary-navy); margin-bottom: 8px;"><i class="fa-solid fa-envelope-open-text"></i> Option A: Formspree (Form Endpoint)</h4>
-          <p style="color: var(--text-light); font-size: 13.5px;">Create a free account at <strong>Formspree.io</strong>. Replace the placeholder endpoint below with your custom form ID. Submissions will be sent to your email, but your email is never visible in the HTML.</p>
-        </div>
-        <div style="background-color: var(--bg-soft); padding: 20px; border-radius: 12px; border-left: 4px solid var(--primary-navy);">
-          <h4 style="color: var(--primary-navy); margin-bottom: 8px;"><i class="fa-solid fa-mask"></i> Option B: Email Forwarding Aliases</h4>
-          <p style="color: var(--text-light); font-size: 13.5px;">Use services like <strong>Firefox Relay</strong>, <strong>SimpleLogin</strong>, or <strong>DuckDuckGo Email Protection</strong>. They generate a free forwarding address (e.g. <code>support@duck.com</code>) that forwards incoming mail to your personal inbox anonymously.</p>
-        </div>
+      <ul style="color: var(--text-light); font-size: 14px; margin-left: 20px; margin-bottom: 20px; line-height: 1.6;">
+        <li><strong>Screenshots / Screen Recordings:</strong> Attach images showing the error state or incorrect behavior.</li>
+        <li><strong>Steps to Simulate:</strong> List the exact actions/taps required to reproduce the bug.</li>
+        <li><strong>App Diagnostics & Logs:</strong> Include the local device debug events (permissions, OCR errors, database state).</li>
+      </ul>
+
+      <h4 style="color: var(--primary-navy); margin-bottom: 8px;"><i class="fa-solid fa-compass" style="color: var(--primary-navy); margin-right: 6px;"></i> Navigation Steps:</h4>
+      <ol style="color: var(--text-light); font-size: 14px; margin-left: 20px; margin-bottom: 20px; line-height: 1.6;">
+        <li>Open the LifeVault app on your device.</li>
+        <li>Tap on the <strong>Settings</strong> tab at the bottom right corner of the navigation bar.</li>
+        <li>Scroll down to the <strong>Diagnostics & System Logs</strong> card section.</li>
+        <li>Tap on <strong>View App Debug Logs</strong> to view, copy, or export the log stream.</li>
+      </ol>
+
+      <div style="text-align: center; margin-top: 24px;">
+        <p style="font-size: 12px; color: var(--text-light); margin-bottom: 8px;">Refer to the settings navigation map below:</p>
+        <img src="settings.jpg" alt="Settings & Diagnostics Navigation Map" style="max-width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--bg-soft); box-shadow: var(--shadow-premium);">
       </div>
     </div>
 
     <!-- Support Form Container -->
     <div class="form-container" style="margin: 0 auto;">
       <h2 style="color: var(--primary-navy); font-size: 24px; margin-bottom: 8px; text-align: center;">Submit a Support Ticket</h2>
-      <p style="color: var(--text-light); font-size: 14px; text-align: center; margin-bottom: 32px;">Please fill out details about the issue you are facing. We will get back to you shortly.</p>
+      <p style="color: var(--text-light); font-size: 14px; text-align: center; margin-bottom: 32px;">Please fill out details about the issue you are facing. Clicking Submit will launch your email client with your details pre-filled.</p>
       
-      <!-- 
-        Replace the action URL with your Formspree endpoint (e.g., https://formspree.io/f/your_form_id)
-        To use this form, create an account on Formspree.io, verify your email, and get your form ID.
-      -->
-      <form action="https://formspree.io/f/placeholder" method="POST">
+      <form action="mailto:mylifevault@gmail.com" method="GET" enctype="text/plain">
         
         <div class="form-group">
           <label for="name">Your Name</label>
@@ -71,7 +75,7 @@
 
         <div class="form-group">
           <label for="email">Your Email Address</label>
-          <input type="email" name="_replyto" id="email" placeholder="johndoe@example.com" required>
+          <input type="email" name="email" id="email" placeholder="johndoe@example.com" required>
         </div>
 
         <div class="form-group">
@@ -87,15 +91,12 @@
         </div>
 
         <div class="form-group">
-          <label for="message">Ticket Description</label>
-          <textarea name="message" id="message" rows="6" placeholder="Describe your question or issue in detail..." required></textarea>
+          <label for="message">Ticket Description (Include reproduction steps & debug logs)</label>
+          <textarea name="message" id="message" rows="6" placeholder="Describe your question or issue in detail. If reporting a bug, paste the debug logs here..." required></textarea>
         </div>
 
-        <!-- Anti-Spam protection -->
-        <input type="text" name="_gotcha" style="display:none">
-
         <button type="submit" class="btn btn-primary" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px;">
-          <i class="fa-solid fa-paper-plane"></i> Submit Ticket
+          <i class="fa-solid fa-envelope"></i> Send Email
         </button>
 
       </form>
