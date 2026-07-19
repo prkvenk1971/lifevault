@@ -29,7 +29,7 @@
   <section class="hero" style="padding: 40px 24px;">
     <div class="hero-content">
       <h1 style="font-size: 36px;">Support <span>Helpdesk</span></h1>
-      <p style="margin-bottom: 0;">Submit a ticket. Our support system routes requests without exposing email addresses.</p>
+      <p style="margin-bottom: 0;">Reach out to us directly via email to resolve any issues or request features.</p>
     </div>
   </section>
 
@@ -39,7 +39,7 @@
     <!-- Tips and Instructions Section -->
     <div style="background-color: var(--white); padding: 32px; border-radius: 16px; box-shadow: var(--shadow-premium); margin-bottom: 32px;">
       <h3 style="color: var(--primary-navy); margin-bottom: 12px;"><i class="fa-solid fa-circle-info" style="color: var(--accent-gold); margin-right: 8px;"></i> How to get Diagnostics & Debug Logs</h3>
-      <p style="color: var(--text-light); font-size: 15px; margin-bottom: 12px;">To help us identify and fix your issue quickly, please include the following in your support request:</p>
+      <p style="color: var(--text-light); font-size: 15px; margin-bottom: 12px;">To help us identify and fix your issue quickly, please include the following in your email:</p>
       
       <ul style="color: var(--text-light); font-size: 14px; margin-left: 20px; margin-bottom: 20px; line-height: 1.6;">
         <li><strong>Screenshots / Screen Recordings:</strong> Attach images showing the error state or incorrect behavior.</li>
@@ -57,49 +57,21 @@
 
       <div style="text-align: center; margin-top: 24px;">
         <p style="font-size: 12px; color: var(--text-light); margin-bottom: 8px;">Refer to the settings navigation map below:</p>
-        <img src="settings.jpg" alt="Settings & Diagnostics Navigation Map" style="max-width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--bg-soft); box-shadow: var(--shadow-premium);">
+        <img src="images/Settings.jpg" alt="Settings & Diagnostics Navigation Map" style="max-width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--bg-soft); box-shadow: var(--shadow-premium);">
       </div>
     </div>
 
-    <!-- Support Form Container -->
-    <div class="form-container" style="margin: 0 auto;">
-      <h2 style="color: var(--primary-navy); font-size: 24px; margin-bottom: 8px; text-align: center;">Submit a Support Ticket</h2>
-      <p style="color: var(--text-light); font-size: 14px; text-align: center; margin-bottom: 32px;">Please fill out details about the issue you are facing. Clicking Submit will launch your email client with your details pre-filled.</p>
+    <!-- Support Contact Box -->
+    <div style="background-color: var(--white); padding: 32px; border-radius: 16px; box-shadow: var(--shadow-premium); text-align: center; margin: 0 auto; max-width: 600px;">
+      <h2 style="color: var(--primary-navy); font-size: 24px; margin-bottom: 12px;">Contact Our Support Team</h2>
+      <p style="color: var(--text-light); font-size: 15px; margin-bottom: 24px;">Please email your queries, bug reports, feature suggestions, or diagnostics details to our support email address:</p>
       
-      <form action="mailto:mylifevault@gmail.com" method="GET" enctype="text/plain">
-        
-        <div class="form-group">
-          <label for="name">Your Name</label>
-          <input type="text" name="name" id="name" placeholder="John Doe" required>
-        </div>
-
-        <div class="form-group">
-          <label for="email">Your Email Address</label>
-          <input type="email" name="email" id="email" placeholder="johndoe@example.com" required>
-        </div>
-
-        <div class="form-group">
-          <label for="topic">Support Category</label>
-          <select name="topic" id="topic" required>
-            <option value="" disabled selected>Select an option</option>
-            <option value="General Question">General Inquiry</option>
-            <option value="Troubleshooting">App Error / Bug</option>
-            <option value="Premium Upgrades">Premium & In-App Purchases</option>
-            <option value="Backup & Restore">Backup & Restores</option>
-            <option value="Feature Request">Feature Suggestion</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <label for="message">Ticket Description (Include reproduction steps & debug logs)</label>
-          <textarea name="message" id="message" rows="6" placeholder="Describe your question or issue in detail. If reporting a bug, paste the debug logs here..." required></textarea>
-        </div>
-
-        <button type="submit" class="btn btn-primary" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px;">
-          <i class="fa-solid fa-envelope"></i> Send Email
-        </button>
-
-      </form>
+      <div style="margin-bottom: 30px;">
+        <a href="mailto:mylifevault@gmail.com" class="btn btn-primary" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; font-size: 18px; padding: 14px 28px; text-decoration: none;">
+          <i class="fa-solid fa-envelope-open-text"></i> mylifevault@gmail.com
+        </a>
+      </div>
+      <p style="color: var(--text-light); font-size: 13px; line-height: 1.5;">We prioritize privacy above all. Your support request email is handled securely and is never shared with third parties.</p>
     </div>
   </main>
 
